@@ -1,1 +1,6 @@
-a
+# Week 4
+Week 4 was eventful. While working through the week Sam and I had to make an urgent and important decision to pivot back to Thin-DR (our platform designed as a backup in the event we could not work with Ali for whatever reason) or stick with Ali's platform. It came down to some of our personal frustrations with the development process. We knew entering this agreement we would not be able to see the code of the backend, but this ended up being detrimental for us. We would send data formed in what was believed to be the correct way, but it would fail to generate the correct response. This led to me being tasked with theory hunting based on objects. Do we have to stream X class over in X way? No? Then what? 
+
+Ultimately, it came down to the final decision that we were being limited (Sam wanted plugins on a backend not frontend agent), so we had to discuss with Ali moving past the platform. Ali was very helpful and insightful. We agreed that since the primary architect of their platform would be unavailable for some time that it would be best to go our separate ways in this regard. I met with Ali to discuss these things and he was very interested in continuing to advise us on some of the threat emulation side like before. 
+
+In terms of work done, I refamiliarized myself with Thin-DR. We made our change later in the week when I had less time to devote to the project. Next sprint I'm excited to hop back in.
