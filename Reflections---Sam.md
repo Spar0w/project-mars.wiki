@@ -1,1 +1,5 @@
-a
+## Week 4
+
+This week marked a crucial steppingstone in our capstone development. We made the decision to pivot back to our own backup platform as our main one rather than sticking with Ali's. This decision happened as we simply couldn't figure out exactly what was going on with the other platform, and it was drastically hindering our ability to make progress in our capstone. So, with the decision made, we began to make steps to move away from the old platform, with Ali being helpful in this process. Damir worked on the relations between us and Ali while I started to rebrand **Thin-DR** (our backup platform) into **Project Mars** (our now main platform). With this included the playbook system that is crucial to our plan of developing small plugins that can work together in a number of ways. This got me excited in the capstone again as I knew exactly how to do what I wanted as all the code was ours. 
+
+Overall, while stressful, this week and sprint was productive and important for the future of this project. I am excited seeing the playbook system work pretty intuitively and I think we'll be able to do some pretty cool stuff from here on out. 
