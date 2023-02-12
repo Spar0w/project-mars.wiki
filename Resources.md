@@ -53,3 +53,6 @@ BillWagner. “C# Docs - Get Started, Tutorials, Reference.” C# Docs - Get Sta
 > [Ethical Frameworks](https://www.brown.edu/academics/science-and-technology-studies/framework-making-ethical-decisions)
 
 Bonde, Sheila, and Paul Firenze. “A Framework for Making Ethical Decisions | Science and Technology Studies.” Brown University, Brown University, https://www.brown.edu/academics/science-and-technology-studies/framework-making-ethical-decisions.  
+
+> [Tweet about Defender and C# DLLs](https://twitter.com/garrynewman/status/1602333762007846912)
+Newman, Garry [@garrynewman] "Still kind of bummed that 100% of the cost of loading an assembly in c# is a built in Windows Defender scan that you can't disable.." Twitter, 12 December 2022, https://twitter.com/garrynewman/status/1602333762007846912
