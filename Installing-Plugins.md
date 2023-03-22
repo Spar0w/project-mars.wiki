@@ -17,4 +17,4 @@ Provided in this repo is the [Compile and Test](https://github.com/Spar0w/projec
 Running this script while in a plugin's directory will attempt to compile the plugin as well as install it in the server named `listener`'s plugin directory. This script is very useful when developing you own plugins. 
 
 Further Reading:
-[Writing and Installing Playbooks](https://github.com/Spar0w/project-mars/wiki/Writing-and-Installing-Playbooks)
+- [Writing and Installing Playbooks](https://github.com/Spar0w/project-mars/wiki/Writing-and-Installing-Playbooks)
