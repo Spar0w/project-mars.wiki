@@ -14,6 +14,6 @@ This command will start the server and, if it's the first time running the serve
 [SCREENSHOT]
 
 Further Reading:
-- Installing the Client
+- [Installing the Client](https://github.com/Spar0w/project-mars/wiki/Installing-the-Client)
 - Installing Plugins
 
