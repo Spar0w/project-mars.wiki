@@ -12,7 +12,7 @@ In its current state, the server and client are required to be run on Windows 10
 
 ## Read More:
  - Install
- - Running the Server
+ - [Installing the Server](https://github.com/Spar0w/project-mars/wiki/Installing-the-Server)
  - Running the Client
  - [Installing Plugins](https://github.com/Spar0w/project-mars/wiki/Installing-Plugins)
  - Writing and Installing Playbooks
