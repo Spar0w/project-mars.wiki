@@ -10,7 +10,8 @@ Download the release or the source provided in this repo. From the command line 
 
 This may error on the first run, complaining about a log file. At the current time of release, this is a known bug. All you need to do is run the server again and the error will be solved. 
 
-This command will start the server and, if it's the first time running the server with that listener name, will create all the 
+This command will start the server and, if it's the first time running the server with that listener name, will create all the directories and other files needed to run the server correctly. 
+
 [SCREENSHOT]
 
 Further Reading:
