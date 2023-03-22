@@ -12,7 +12,7 @@ This may error on the first run, complaining about a log file. At the current ti
 
 This command will start the server and, if it's the first time running the server with that listener name, will create all the directories and other files needed to run the server correctly. 
 
-[SCREENSHOT]
+![](https://github.com/Spar0w/project-mars/blob/main/wiki/serverfirstrun.png)
 
 The server menu is stripped down on first launch until clients, plugins, or playbooks are setup. The menu will expand as more options become available to it. This is a mitigation in hopes of preventing the user from running commands/plugins that don't exist. 
 
