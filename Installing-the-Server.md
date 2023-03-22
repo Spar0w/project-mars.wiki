@@ -14,6 +14,10 @@ This command will start the server and, if it's the first time running the serve
 
 [SCREENSHOT]
 
+The server menu is stripped down on first launch until clients, plugins, or playbooks are setup. The menu will expand as more options become available to it. This is a mitigation in hopes of preventing the user from running commands/plugins that don't exist. 
+
+It's possible that you believe to have set up a listener with clients and plugins but still see the menu options above. In this case, double check that you are running the server with the correct listener name that you set it up with. 
+
 Further Reading:
 - [Installing the Client](https://github.com/Spar0w/project-mars/wiki/Installing-the-Client)
 - [Installing Plugins](https://github.com/Spar0w/project-mars/wiki/Installing-Plugins)
