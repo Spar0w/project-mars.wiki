@@ -1,4 +1,4 @@
-[SCREENSHOT]
+![](https://github.com/Spar0w/project-mars/blob/main/wiki/pluginloading.png)
 
 ## Overview
 
