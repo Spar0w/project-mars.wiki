@@ -1,3 +1,5 @@
+[SCREENSHOT]
+
 ## Overview
 
 When you have a server set up and configured, you will need to install plugins to the server if you want to use the plugin system. There are a few ways to achieve this, but essentially all you need to do is drop a compiled plugin DLL into the server's plugins folder.
