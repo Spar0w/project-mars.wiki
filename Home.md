@@ -10,7 +10,7 @@ The purpose of Project Mars is to provide a simple and robust platform to emulat
 
 In its current state, the server and client are required to be run on Windows 10+ with dotnet 6.X installed. 
 
-### Read More:
+## Read More:
  - Install
  - Running the Server
  - Running the Client
