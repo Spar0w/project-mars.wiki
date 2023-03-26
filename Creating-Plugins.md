@@ -11,10 +11,14 @@ You can change the .NET version in the csproj file by setting `TargetFramework` 
 
 2. Import `MarsClient.Plugins` as a dependency. In Visual Studio under the "Solution Explorer", right click "Dependencies" and import the compiled latest `MarsClient.Plugins.dll` file.
 3. Specify `using MarsClient.Plugins` in your class file.
-4. Create a class that derives from `Plugin`.
+4. Create a class that derives from `Plugin` - `class MyPlugin : Plugin`
 5. Override the `Name`, `Author`, and `Version` parameters:
 ```
  public override string Name => "ChromeOpener";
  public override string Author => "Damir Hajrovic";
  public override string Version => "v1";
 ```
+6. Define a new `public` method for a command that returns a `IDictionary<string, dynamic>` with any number of arguments. 
+7. Define a new `CommandAttributes` attribute for the method: `[CommandAttributes("MethodName", arguments = 0, description = "Method description.")]`
+8. Use the `MarsClient.Plugins.Plugin.CreateReturnDict` method to help create the expected return values. A status of `0` indicates success.
+9. Compile the class library and install.
