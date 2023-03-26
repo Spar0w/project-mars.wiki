@@ -6,4 +6,15 @@ Plugins for Mars are compiled C# class libraries (DLLs). For installation, see [
 # Creation
 1. Create a new C# class library project using .NET 6.0 - `dotnet new classlib`
 > When you run an SDK command, [the SDK uses the latest installed version](https://learn.microsoft.com/en-us/dotnet/core/versions/selection#the-sdk-uses-the-latest-installed-version).
-2. 
+
+You can change the .NET version in the csproj file by setting `TargetFramework` to `net6.0`.
+
+2. Import `MarsClient.Plugins` as a dependency. In Visual Studio under the "Solution Explorer", right click "Dependencies" and import the compiled latest `MarsClient.Plugins.dll` file.
+3. Specify `using MarsClient.Plugins` in your class file.
+4. Create a class that derives from `Plugin`.
+5. Override the `Name`, `Author`, and `Version` parameters:
+```
+ public override string Name => "ChromeOpener";
+ public override string Author => "Damir Hajrovic";
+ public override string Version => "v1";
+```
