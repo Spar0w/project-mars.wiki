@@ -13,5 +13,5 @@ Essentially, this library is a declaration of a `Plugin` class with various meth
 # Week 6
 I spent this week working on continuing to establish a good plugin API core. Sam had temporarily coded a system for plugins to handle inputs through providing the server a json options file. I instead coded a system where plugin commands and their arguments are defined inside the plugin code itself using C# attributes. Spent a lot of time into testing that and getting it just right. Had to bug fix a lot of issues that resulted cause of this change in the server code. Server is now able to load plugins in its memory too to analyze the commands to present to the user. 
 
-# Week 8
+# Week 9
 This week involved looking back at existing code and working to refactor/clean it. I spent time researching ideas on how to better implement Plugin command method arguments. Likewise, I started writing documentation on how to actually build a plugin now. A key problem I discovered is that plugins will crash if they depend on a library that is not already imported by the main agent and server. I reckon next week I will get to fixing this by using a process of iterating over plugin dependencies and mounting them during runtime too. 
