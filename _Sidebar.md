@@ -12,6 +12,7 @@
 
 ## Plugins
 ### [Chrome Opener](https://github.com/Spar0w/project-mars/wiki/Chrome-Opener)
+### [Dropper](https://github.com/Spar0w/project-mars/wiki/Dropper)
 ### [Processes](https://github.com/Spar0w/project-mars/wiki/Processes)
 
 ## Capstone Dependencies
