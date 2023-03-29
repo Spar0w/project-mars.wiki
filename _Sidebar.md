@@ -11,8 +11,8 @@
 ###  [Writing and Installing Playbooks](https://github.com/Spar0w/project-mars/wiki/Writing-and-Installing-Playbooks)
 
 ## Plugins
-### [Chrome Opener] (https://github.com/Spar0w/project-mars/wiki/Chrome-Opener)
-### [Processes] (https://github.com/Spar0w/project-mars/wiki/Processes)
+### [Chrome Opener](https://github.com/Spar0w/project-mars/wiki/Chrome-Opener)
+### [Processes](https://github.com/Spar0w/project-mars/wiki/Processes)
 
 ## Capstone Dependencies
 
