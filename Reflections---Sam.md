@@ -40,3 +40,6 @@ Overall it was a relatively productive week, but I feel like we could have writt
 
 ## Week 09
 This week was spent cleaning up what we already had as well as preparing for an "official release". Basically, we just wanted everything to look nice before we made the repo public. I spent a lot of time reading code to see what needed to be refactored. I then wrote a lot of documentation on how to use and set up Project Mars. At this point, most all the documentation has been written, I just want to add instructions and information for each of the individual plugins that we have. There are also some bits of code that I just didn't refactor/clean up before the release was created, so I want to also clean that up this coming week. 
+
+## Week 10
+This week was spent writing some more documentation and cleaning up we had a little bit more as well as thinking about next sprint and what we should do to wrap things up. 
