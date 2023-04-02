@@ -27,3 +27,4 @@
 ###  [Resources](https://github.com/Spar0w/project-mars/wiki/Resources)
 ###  [Sprint 1: Objectives and Tasks](https://github.com/Spar0w/project-mars/wiki/Sprint-1:-Objectives-and-Tasks)
 ###  [Sprint 2: Objectives and Tasks](https://github.com/Spar0w/project-mars/wiki/Sprint-2:-Objectives-and-Tasks)
+###  [Sprint 3: Objectives and Tasks](https://github.com/Spar0w/project-mars/wiki/Sprint-3:-Objectives-and-Tasks)
